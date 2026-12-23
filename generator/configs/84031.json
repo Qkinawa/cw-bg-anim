@@ -1,0 +1,295 @@
+{
+  "seed": 1109698178,
+  "water": [],
+  "plants": [
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "polygon": [[0, 651], [114, 631], [177, 705], [155, 732], [174, 829], [156, 904], [0, 924]],
+      "colors": [
+        {
+          "h": [165, 237],
+          "s": [0.065, 0.8],
+          "v": [0.41, 1],
+          "b-r": [13, 255]
+        }
+      ],
+      "close_iter": 3,
+      "fill_holes": true,
+      "min_area": 117,
+      "root": [[0, 900], [152, 894]],
+      "amplitude": 2.3,
+      "edge_feather": 15,
+      "warp_margin": 4,
+      "warp_soft": 2.8,
+      "parts": {
+        "size": 38,
+        "amount": 0.68,
+        "phase_spread": 0.62,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.09,
+        "arc": 0.85
+      },
+      "power": 1.17,
+      "along_ratio": 0.12,
+      "reach": 192
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "polygon": [[157, 734], [195, 646], [270, 598], [381, 592], [465, 652], [471, 785], [431, 817], [392, 824], [364, 879], [340, 924], [204, 907], [159, 816]],
+      "colors": [
+        {
+          "h": [165, 237],
+          "s": [0.065, 0.8],
+          "v": [0.41, 1],
+          "b-r": [13, 255]
+        }
+      ],
+      "close_iter": 3,
+      "fill_holes": true,
+      "min_area": 117,
+      "root": [[168, 854], [268, 925], [360, 914], [439, 845]],
+      "amplitude": 2.5,
+      "edge_feather": 15,
+      "warp_margin": 4,
+      "warp_soft": 2.8,
+      "parts": {
+        "size": 38,
+        "amount": 0.68,
+        "phase_spread": 0.62,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.09,
+        "arc": 0.85
+      },
+      "power": 1.17,
+      "along_ratio": 0.12,
+      "reach": 242
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "polygon": [[351, 918], [367, 874], [409, 846], [438, 812], [501, 798], [567, 859], [664, 868], [699, 1000], [364, 1000]],
+      "colors": [
+        {
+          "h": [165, 237],
+          "s": [0.065, 0.8],
+          "v": [0.41, 1],
+          "b-r": [13, 255]
+        }
+      ],
+      "close_iter": 3,
+      "fill_holes": true,
+      "min_area": 117,
+      "root": [[367, 1000], [671, 1000]],
+      "amplitude": 2.35,
+      "edge_feather": 15,
+      "warp_margin": 4,
+      "warp_soft": 2.8,
+      "parts": {
+        "size": 38,
+        "amount": 0.68,
+        "phase_spread": 0.62,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.09,
+        "arc": 0.85
+      },
+      "power": 1.17,
+      "along_ratio": 0.12,
+      "reach": 141
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "polygon": [[482, 503], [597, 441], [688, 447], [774, 395], [852, 365], [967, 385], [1000, 538], [1000, 740], [837, 768], [671, 803], [602, 739], [561, 619], [495, 580]],
+      "colors": [
+        {
+          "h": [165, 237],
+          "s": [0.065, 0.8],
+          "v": [0.41, 1],
+          "b-r": [13, 255]
+        }
+      ],
+      "close_iter": 3,
+      "fill_holes": true,
+      "min_area": 117,
+      "root": [[500, 585], [596, 683], [652, 789], [824, 766], [996, 757]],
+      "amplitude": 2.4,
+      "edge_feather": 15,
+      "warp_margin": 4,
+      "warp_soft": 2.8,
+      "parts": {
+        "size": 38,
+        "amount": 0.68,
+        "phase_spread": 0.62,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.09,
+        "arc": 0.85
+      },
+      "power": 1.17,
+      "along_ratio": 0.12,
+      "reach": 258
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "polygon": [[0, 252], [94, 234], [142, 197], [261, 215], [355, 243], [454, 337], [447, 485], [388, 536], [157, 559], [0, 435]],
+      "colors": [
+        {
+          "h": [165, 237],
+          "s": [0.065, 0.8],
+          "v": [0.41, 1],
+          "b-r": [13, 255]
+        }
+      ],
+      "close_iter": 3,
+      "fill_holes": true,
+      "min_area": 117,
+      "root": [[0, 444], [139, 512], [269, 459], [423, 509]],
+      "amplitude": 1.95,
+      "edge_feather": 15,
+      "warp_margin": 4,
+      "warp_soft": 2.8,
+      "parts": {
+        "size": 31,
+        "amount": 0.68,
+        "phase_spread": 0.62,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.09,
+        "arc": 0.85
+      },
+      "power": 1.17,
+      "along_ratio": 0.12,
+      "reach": 215
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "polygon": [[197, 0], [412, 0], [434, 93], [400, 205], [266, 176], [241, 119]],
+      "colors": [
+        {
+          "h": [165, 237],
+          "s": [0.065, 0.8],
+          "v": [0.41, 1],
+          "b-r": [13, 255]
+        }
+      ],
+      "close_iter": 3,
+      "fill_holes": true,
+      "min_area": 117,
+      "root": [[240, 145], [403, 194]],
+      "amplitude": 1.8,
+      "edge_feather": 15,
+      "warp_margin": 4,
+      "warp_soft": 2.8,
+      "parts": {
+        "size": 31,
+        "amount": 0.68,
+        "phase_spread": 0.62,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.09,
+        "arc": 0.85
+      },
+      "power": 1.17,
+      "along_ratio": 0.12,
+      "reach": 153
+    }
+  ],
+  "mist": null,
+  "fireflies": null,
+  "light": [
+    {
+      "pattern": "soft",
+      "strength": 0.04,
+      "lift": 1.0,
+      "tint": [1.0, 1.0, 0.92],
+      "light": [40, 220],
+      "highlights": {
+        "ambient": 0.53,
+        "palette": [[9.8, 13.72, 10.78], [5, 7.41, 6.25], [0.88, 1.51, 1.51], [0, 0, 0], [2.94, 4.66, 4.31]],
+        "strokes": [
+          {
+            "path": [[123, 96], [211, 77]],
+            "radius": 45,
+            "light": [74, 87],
+            "peak": 0,
+            "gain": 0.89
+          },
+          {
+            "path": [[361, 184], [430, 106]],
+            "radius": 51,
+            "light": [55, 65],
+            "peak": 0.84,
+            "gain": 1.02
+          },
+          {
+            "path": [[547, 95], [725, 122], [820, 174]],
+            "radius": 50,
+            "light": [70, 82],
+            "peak": 2.46,
+            "gain": 0.75
+          },
+          {
+            "path": [[710, 285], [790, 289]],
+            "radius": 50,
+            "light": [69, 81],
+            "peak": 3.42,
+            "gain": 0.68
+          },
+          {
+            "path": [[344, 443], [504, 337], [590, 226]],
+            "radius": 62,
+            "light": [60, 70],
+            "peak": 4.32,
+            "gain": 0.93
+          },
+          {
+            "path": [[123, 525], [244, 507], [356, 472]],
+            "radius": 61,
+            "light": [62, 73],
+            "peak": 0.19,
+            "gain": 1.06
+          },
+          {
+            "path": [[437, 662], [565, 714], [639, 778]],
+            "radius": 64,
+            "light": [61, 72],
+            "peak": 1.58,
+            "gain": 0.62
+          },
+          {
+            "path": [[792, 878], [958, 908]],
+            "radius": 63,
+            "light": [65, 76],
+            "peak": 3.62,
+            "gain": 0.89
+          },
+          {
+            "path": [[470, 906], [581, 951]],
+            "radius": 48,
+            "light": [68, 80],
+            "peak": 4.13,
+            "gain": 0.82
+          }
+        ]
+      }
+    }
+  ],
+  "balance": {
+    "fixed": {
+      "light": 1.0
+    }
+  }
+}

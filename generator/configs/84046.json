@@ -1,0 +1,46 @@
+{
+  "seed": 318875110,
+  "water": [],
+  "plants": [],
+  "mist": null,
+  "fireflies": null,
+  "rays": [
+    {
+      "polygon": [[0, 0], [361, 0], [521, 263], [559, 371], [551, 432], [577, 515], [544, 577], [495, 593], [302, 468], [176, 347], [0, 387]],
+      "direction": [0.52, 0.85],
+      "light": [22, 85],
+      "shaft_width": 18,
+      "strength": 0.15,
+      "edge_feather": 50,
+      "flicker_spread": 2.25
+    },
+    {
+      "polygon": [[331, 0], [465, 0], [615, 123], [718, 204], [781, 271], [869, 383], [848, 439], [754, 404], [660, 325], [570, 244], [450, 151]],
+      "direction": [0.97, 1],
+      "edge_feather": 75,
+      "shaft_width": 18,
+      "light": [14, 62],
+      "strength": 0.165,
+      "flicker_spread": 1.46
+    }
+  ],
+  "particles": {
+    "polygon": [[190, 60], [360, 60], [560, 330], [640, 620], [520, 650], [360, 420], [210, 230]],
+    "style": "glow",
+    "count": 18,
+    "direction": [0.25, 1],
+    "speed": [1.5, 3.5],
+    "life": [2, 4],
+    "size": [0.8, 1.4],
+    "brightness": [0.45, 0.8],
+    "color": [225, 235, 130],
+    "wobble": 2.0,
+    "glow_strength": 0.35
+  },
+  "balance": {
+    "fixed": {
+      "particles": 1.0,
+      "rays": 1.0
+    }
+  }
+}

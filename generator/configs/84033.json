@@ -1,0 +1,424 @@
+{
+  "seed": 741001134,
+  "water": [],
+  "plants": [
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 11,
+      "polygon": [[206, 762], [282, 753], [358, 724], [403, 736], [419, 831], [293, 856], [224, 850]],
+      "root": [[231, 840], [301, 834], [385, 805]],
+      "amplitude": 1.72,
+      "edge_feather": 10,
+      "parts": {
+        "size": 23,
+        "amount": 0.71,
+        "phase_spread": 0.69,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.11,
+        "arc": 0.85
+      },
+      "along_ratio": 0.11
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 11,
+      "polygon": [[0, 885], [111, 892], [222, 876], [233, 1000], [0, 1000]],
+      "root": [[0, 998], [205, 998]],
+      "amplitude": 1.72,
+      "edge_feather": 10,
+      "parts": {
+        "size": 23,
+        "amount": 0.71,
+        "phase_spread": 0.69,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.11,
+        "arc": 0.85
+      },
+      "along_ratio": 0.11
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 11,
+      "polygon": [[0, 489], [151, 487], [197, 527], [201, 615], [0, 657]],
+      "root": [[0, 625], [85, 633], [184, 603]],
+      "amplitude": 1.72,
+      "edge_feather": 10,
+      "parts": {
+        "size": 23,
+        "amount": 0.71,
+        "phase_spread": 0.69,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.11,
+        "arc": 0.85
+      },
+      "along_ratio": 0.11
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 11,
+      "polygon": [[32, 423], [175, 427], [292, 441], [300, 505], [170, 513], [141, 501], [34, 493]],
+      "root": [[45, 501], [270, 501]],
+      "amplitude": 1.72,
+      "edge_feather": 10,
+      "parts": {
+        "size": 23,
+        "amount": 0.71,
+        "phase_spread": 0.69,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.11,
+        "arc": 0.85
+      },
+      "along_ratio": 0.11
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [205, 265],
+          "s": [0.15, 1],
+          "v": [0.25, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 15,
+      "polygon": [[30, 645], [200, 645], [200, 708], [30, 708]],
+      "root": [[30, 706], [200, 706]],
+      "amplitude": 1.8,
+      "edge_feather": 8
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [205, 265],
+          "s": [0.15, 1],
+          "v": [0.25, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 11,
+      "polygon": [[402, 473], [476, 450], [533, 465], [599, 515], [620, 561], [523, 590], [403, 590]],
+      "root": [[420, 583], [600, 583]],
+      "amplitude": 1.72,
+      "edge_feather": 10,
+      "parts": {
+        "size": 23,
+        "amount": 0.71,
+        "phase_spread": 0.69,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.11,
+        "arc": 0.85
+      },
+      "along_ratio": 0.11
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [205, 265],
+          "s": [0.15, 1],
+          "v": [0.25, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 11,
+      "polygon": [[543, 589], [603, 568], [648, 549], [700, 544], [712, 605], [567, 657]],
+      "root": [[565, 635], [687, 604]],
+      "amplitude": 1.72,
+      "edge_feather": 10,
+      "parts": {
+        "size": 23,
+        "amount": 0.71,
+        "phase_spread": 0.69,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.11,
+        "arc": 0.85
+      },
+      "along_ratio": 0.11
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 15,
+      "polygon": [[385, 325], [475, 325], [475, 382], [385, 382]],
+      "root": [[385, 380], [475, 380]],
+      "amplitude": 1.8,
+      "edge_feather": 8
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 15,
+      "polygon": [[655, 255], [748, 255], [748, 342], [655, 342]],
+      "root": [[655, 340], [748, 340]],
+      "amplitude": 1.8,
+      "edge_feather": 8
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 15,
+      "polygon": [[660, 350], [790, 350], [790, 440], [660, 440]],
+      "root": [[660, 438], [790, 438]],
+      "amplitude": 1.8,
+      "edge_feather": 8
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 15,
+      "polygon": [[862, 355], [938, 355], [938, 435], [862, 435]],
+      "root": [[862, 433], [938, 433]],
+      "amplitude": 1.8,
+      "edge_feather": 8
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 15,
+      "polygon": [[612, 442], [730, 442], [730, 518], [612, 518]],
+      "root": [[612, 516], [730, 516]],
+      "amplitude": 1.8,
+      "edge_feather": 8
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 15,
+      "polygon": [[788, 455], [918, 455], [918, 535], [788, 535]],
+      "root": [[788, 533], [918, 533]],
+      "amplitude": 1.8,
+      "edge_feather": 8
+    },
+    {
+      "mode": "warp",
+      "warp_mask": true,
+      "mask_method": "color",
+      "colors": [
+        {
+          "h": [285, 355],
+          "s": [0.25, 1],
+          "v": [0.15, 1]
+        }
+      ],
+      "close_iter": 2,
+      "min_area": 11,
+      "polygon": [[212, 684], [318, 656], [441, 660], [440, 720], [364, 735], [249, 759], [219, 748]],
+      "root": [[243, 753], [311, 741], [409, 725]],
+      "amplitude": 1.72,
+      "edge_feather": 10,
+      "parts": {
+        "size": 23,
+        "amount": 0.71,
+        "phase_spread": 0.69,
+        "amp_jitter": [0.72, 1.12],
+        "dir_jitter": 16,
+        "smooth": 0.48,
+        "flutter": 0.11,
+        "arc": 0.85
+      },
+      "along_ratio": 0.11
+    }
+  ],
+  "mist": null,
+  "fireflies": null,
+  "wind": {
+    "polygon": [[0, 320], [210, 300], [350, 240], [600, 250], [700, 300], [1000, 330], [1000, 1000], [0, 1000]],
+    "exclude": [
+      [[725, 225], [1000, 178], [1000, 736], [920, 709], [868, 693], [838, 656], [880, 570], [926, 484], [960, 427], [957, 365], [861, 329], [754, 324]]
+    ],
+    "colors": [
+      {
+        "h": [70, 140],
+        "s": [0.25, 1],
+        "v": [0.12, 0.7]
+      }
+    ],
+    "direction": [1, 0.15],
+    "edge_feather": 48
+  },
+  "light": [
+    {
+      "pattern": "soft",
+      "direction": [1, 0.2],
+      "light": [80, 210],
+      "strength": 0.035,
+      "lift": 0.5,
+      "tint": [1.0, 0.98, 0.88],
+      "highlights": {
+        "ambient": 0.46,
+        "palette": [[8.22, 7.59, 3.8], [4.77, 4.17, 1.89], [1.15, 0.88, 0.34], [0, 0, 0], [3.25, 2.58, 1.14]],
+        "strokes": [
+          {
+            "path": [[4, 88], [213, 105]],
+            "radius": 34,
+            "light": [102, 117],
+            "peak": 4.73,
+            "gain": 0.9
+          },
+          {
+            "path": [[238, 111], [401, 141], [539, 184]],
+            "radius": 39,
+            "light": [101, 119],
+            "peak": 1.35,
+            "gain": 0.76
+          },
+          {
+            "path": [[488, 154], [622, 186], [729, 183]],
+            "radius": 35,
+            "light": [95, 112],
+            "peak": 2.3,
+            "gain": 0.93
+          },
+          {
+            "path": [[137, 150], [304, 212], [511, 279]],
+            "radius": 36,
+            "light": [96, 108],
+            "peak": 3.18,
+            "gain": 1.02
+          },
+          {
+            "path": [[281, 400], [439, 381], [593, 353]],
+            "radius": 65,
+            "light": [89, 100],
+            "peak": 4,
+            "gain": 1.08
+          },
+          {
+            "path": [[141, 492], [346, 491], [457, 442]],
+            "radius": 56,
+            "light": [87, 93],
+            "peak": 0.58,
+            "gain": 0.93
+          },
+          {
+            "path": [[512, 766], [616, 718]],
+            "radius": 41,
+            "light": [115, 135],
+            "peak": 1.83,
+            "gain": 0.84
+          }
+        ]
+      }
+    }
+  ],
+  "balance": {
+    "fixed": {
+      "wind": 0.9011583,
+      "light": 1.8023165,
+      "plants": 1.1821622
+    }
+  }
+}
